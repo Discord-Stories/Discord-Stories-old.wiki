@@ -1,5 +1,4 @@
-# How does it work? (Technically)   
-## Create account ##
+ ## Create account ##
 Once you download this plugin and when it get started, one Discord Stories account is created on the database online. 
 <br/>
 <br/>
